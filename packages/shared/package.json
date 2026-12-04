@@ -1,0 +1,19 @@
+{
+  "name": "@vatra/shared",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Game rules, word packs, types and schemas shared by every app",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@vatra/config": "workspace:*",
+    "eslint": "^9.39.5",
+    "typescript": "~6.0.3"
+  }
+}

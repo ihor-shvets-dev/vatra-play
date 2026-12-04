@@ -1,0 +1,4 @@
+{
+  "extends": "@vatra/config/tsconfig/library.json",
+  "include": ["src"]
+}

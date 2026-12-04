@@ -65,10 +65,12 @@ packages/
 - Naming: `PascalCase` components, `camelCase` functions and variables, `kebab-case` folders, `SCREAMING_SNAKE_CASE` constants.
 - No copy-paste: if logic repeats, move it to `packages/shared`.
 - Errors: throw typed errors with user-friendly messages; never swallow errors silently.
-- Comments explain *why*, not *what*.
+- Comments explain _why_, not _what_.
 - UI theme: dark gray-black base with a warm bonfire accent (amber/orange). Never use a dark navy-blue theme. Mobile-first, large touch targets, accessible (labels, contrast, keyboard).
 
 ## Commands
+
+Requires Node 26 (see `.nvmrc`) and pnpm (version pinned in `package.json` → `packageManager`).
 
 ```bash
 pnpm install          # install everything
@@ -77,6 +79,7 @@ pnpm build            # build all packages
 pnpm test             # run all tests
 pnpm lint             # lint everything
 pnpm typecheck        # strict type check
+pnpm format           # format with Prettier (format:check to only check)
 docker compose up -d db                    # start PostgreSQL
 pnpm --filter server prisma migrate dev    # apply DB migrations
 ```

@@ -9,11 +9,16 @@
   },
   "scripts": {
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "jest"
   },
   "devDependencies": {
+    "@jest/globals": "^30.5.2",
+    "@swc/core": "^1.16.22",
+    "@swc/jest": "^0.2.39",
     "@vatra/config": "workspace:*",
     "eslint": "^9.39.5",
+    "jest": "^30.5.2",
     "typescript": "~6.0.3"
   }
 }

@@ -1,3 +1,9 @@
 packages:
   - apps/*
   - packages/*
+
+# pnpm blocks dependency install scripts by default. Neither of these needs
+# its script: both ship prebuilt binaries as optional dependencies.
+allowBuilds:
+  '@parcel/watcher': false
+  '@swc/core': false
